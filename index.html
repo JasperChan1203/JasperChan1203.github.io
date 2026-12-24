@@ -248,11 +248,12 @@
     </div><!-- end main-content -->
 
     <footer>
-      <p><i data-lucide="map-pin" class="inline-icon"></i>Shenzhen, China &nbsp;·&nbsp; © 2025 Jianpeng Chen &nbsp;·&nbsp; <a href="mailto:jianpengchen@link.cuhk.edu.cn">jianpengchen@link.cuhk.edu.cn</a></p>
+      <p><i data-lucide="map-pin" class="inline-icon"></i>Shenzhen, China &nbsp;·&nbsp; © <span id="copyright-year">2026</span> Jianpeng Chen &nbsp;·&nbsp; <a href="mailto:jianpengchen@link.cuhk.edu.cn">jianpengchen@link.cuhk.edu.cn</a></p>
     </footer>
 
   </div><!-- end container -->
 
+  <script>document.getElementById("copyright-year").textContent = new Date().getUTCFullYear();</script>
   <script>lucide.createIcons();</script>
   <script>
     const sections = document.querySelectorAll('section[id]');
